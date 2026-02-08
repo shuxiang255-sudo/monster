@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Play Monster Survivors free online game. Survive endless waves of monsters, unlock powerful abilities, and become the ultimate survivor in this thrilling action-packed adventure.">
+    <meta name="keywords" content="Monster Survivors, free online game, survival game, action game, browser game, monster game">
+    <meta name="author" content="Monster Survivors">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Monster Survivors - Free Online Survival Game">
+    <meta property="og:description" content="Survive endless waves of monsters, unlock powerful abilities, and become the ultimate survivor in this thrilling action-packed adventure.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://monstersurvivors.com">
+    <meta property="og:image" content="https://monstersurvivors.com/og-image.jpg">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Monster Survivors - Free Online Survival Game">
+    <meta name="twitter:description" content="Survive endless waves of monsters, unlock powerful abilities, and become the ultimate survivor.">
+    <meta name="twitter:image" content="https://monstersurvivors.com/twitter-image.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://monstersurvivors.com">
+
+    <title>Monster Survivors - Free Online Survival Game | Play Now</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://monstersurvivors.com/favicon.ico">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Styles -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+        * {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+        }
+
+        .game-container {
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .apple-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .apple-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .glow {
+            box-shadow: 0 0 40px rgba(102, 126, 234, 0.4);
+        }
+
+        iframe {
+            border: none;
+        }
+
+        .feature-icon {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="text-gray-100">
+    <!-- Header -->
+    <header class="py-6 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl apple-gradient flex items-center justify-center">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+                    </svg>
+                </div>
+                <span class="text-xl font-bold text-gradient">Monster Survivors</span>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#game" class="text-gray-300 hover:text-white transition-colors duration-200">Play Now</a>
+                <a href="#about" class="text-gray-300 hover:text-white transition-colors duration-200">About</a>
+                <a href="#features" class="text-gray-300 hover:text-white transition-colors duration-200">Features</a>
+                <a href="#controls" class="text-gray-300 hover:text-white transition-colors duration-200">Controls</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
+                <span class="text-gradient">Monster Survivors</span>
+            </h1>
+            <p class="text-xl sm:text-2xl text-gray-300 mb-8 font-light">
+                Survive endless waves of monsters, unlock powerful abilities, and become the ultimate survivor in this thrilling action-packed adventure.
+            </p>
+            <a href="#game" class="inline-block apple-gradient px-8 py-4 rounded-full font-semibold text-white hover:opacity-90 transition-all duration-200 transform hover:scale-105 shadow-lg">
+                Play Now Free
+            </a>
+        </div>
+    </section>
+
+    <!-- Game Section -->
+    <section id="game" class="py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="game-container rounded-3xl overflow-hidden glow">
+                <div class="aspect-video w-full">
+                    <iframe
+                        src="https://cloud.onlinegames.io/games/2025/unity/monster-survivors/index-og.html"
+                        title="Monster Survivors Game"
+                        width="100%"
+                        height="100%"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="apple-card rounded-3xl p-8 sm:p-12">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-6 text-gradient">About Monster Survivors</h2>
+                <div class="prose prose-lg max-w-none text-gray-300 space-y-4">
+                    <p>
+                        Monster Survivors is an intense roguelike survival game that challenges you to withstand relentless waves of creatures from the depths. As you progress through each grueling round, you'll collect experience points, level up your character, and choose from a variety of devastating abilities to create your unique playstyle.
+                    </p>
+                    <p>
+                        The game features dynamic progression systems where each run offers a completely different experience. Start with basic attacks and evolve into a powerhouse capable of decimating thousands of monsters with a single blow. Unlock new characters, discover hidden secrets, and push your limits to see how long you can survive against the overwhelming horde.
+                    </p>
+                    <p>
+                        With its addictive gameplay loop, stunning visual effects, and ever-increasing difficulty curve, Monster Survivors delivers endless entertainment for casual players and hardcore gamers alike. Whether you have five minutes or five hours, the game always has something new to offer.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-12 text-center text-gradient">Game Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="apple-card rounded-2xl p-6 hover:scale-105 transition-transform duration-200">
+                    <div class="text-4xl mb-4">⚔️</div>
+                    <h3 class="text-xl font-semibold mb-3">Dynamic Combat System</h3>
+                    <p class="text-gray-400">Experience fast-paced, automated combat that keeps you engaged as you dodge and weave through monster hordes.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6 hover:scale-105 transition-transform duration-200">
+                    <div class="text-4xl mb-4">🎮</div>
+                    <h3 class="text-xl font-semibold mb-3">Multiple Characters</h3>
+                    <p class="text-gray-400">Unlock and play as diverse heroes, each with unique starting abilities and progression paths.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6 hover:scale-105 transition-transform duration-200">
+                    <div class="text-4xl mb-4">📈</div>
+                    <h3 class="text-xl font-semibold mb-3">Roguelike Progression</h3>
+                    <p class="text-gray-400">Every run is different with randomized upgrades, power-ups, and evolving enemy patterns.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6 hover:scale-105 transition-transform duration-200">
+                    <div class="text-4xl mb-4">💎</div>
+                    <h3 class="text-xl font-semibold mb-3">Power-Up Combinations</h3>
+                    <p class="text-gray-400">Combine dozens of unique abilities to create game-breaking builds and dominate the battlefield.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6 hover:scale-105 transition-transform duration-200">
+                    <div class="text-4xl mb-4">🌟</div>
+                    <h3 class="text-xl font-semibold mb-3">Epic Boss Battles</h3>
+                    <p class="text-gray-400">Face off against terrifying boss monsters that test your skills and strategic thinking.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6 hover:scale-105 transition-transform duration-200">
+                    <div class="text-4xl mb-4">🏆</div>
+                    <h3 class="text-xl font-semibold mb-3">Achievement System</h3>
+                    <p class="text-gray-400">Complete challenges and unlock achievements to prove your survival expertise.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Play Section -->
+    <section id="controls" class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="apple-card rounded-3xl p-8 sm:p-12">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-8 text-gradient">How to Play</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 flex items-center">
+                            <span class="w-8 h-8 rounded-full apple-gradient flex items-center justify-center text-white mr-3 text-sm">1</span>
+                            Movement
+                        </h3>
+                        <p class="text-gray-400 ml-11">Use WASD, arrow keys, or drag your finger across the screen to move your character. Positioning is key to survival!</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 flex items-center">
+                            <span class="w-8 h-8 rounded-full apple-gradient flex items-center justify-center text-white mr-3 text-sm">2</span>
+                            Auto-Attack
+                        </h3>
+                        <p class="text-gray-400 ml-11">Your character automatically attacks nearby enemies. Focus on dodging and finding the best positions.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 flex items-center">
+                            <span class="w-8 h-8 rounded-full apple-gradient flex items-center justify-center text-white mr-3 text-sm">3</span>
+                            Level Up
+                        </h3>
+                        <p class="text-gray-400 ml-11">Collect XP gems from defeated enemies. When you level up, choose powerful new abilities or upgrades.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 flex items-center">
+                            <span class="w-8 h-8 rounded-full apple-gradient flex items-center justify-center text-white mr-3 text-sm">4</span>
+                            Survive
+                        </h3>
+                        <p class="text-gray-400 ml-11">Each wave brings stronger enemies. How long can you survive against the endless monster horde?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-8 text-center text-gradient">Pro Tips for New Survivors</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="apple-card rounded-2xl p-6">
+                    <h3 class="text-lg font-semibold mb-3">🎯 Prioritize Movement Speed</h3>
+                    <p class="text-gray-400 text-sm">Faster movement means better positioning and more opportunities to collect XP gems.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6">
+                    <h3 class="text-lg font-semibold mb-3">🔄 Synergize Your Builds</h3>
+                    <p class="text-gray-400 text-sm">Look for abilities that complement each other for devastating combo effects.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6">
+                    <h3 class="text-lg font-semibold mb-3">💰 Collect Everything</h3>
+                    <p class="text-gray-400 text-sm">Every XP gem counts. Don't let valuable resources go to waste during intense moments.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6">
+                    <h3 class="text-lg font-semibold mb-3">⏰ Time Your Upgrades</h3>
+                    <p class="text-gray-400 text-sm">Save your level-ups for crucial moments when you need that immediate power boost.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-12 text-center text-gradient">Frequently Asked Questions</h2>
+            <div class="space-y-6">
+                <div class="apple-card rounded-2xl p-6">
+                    <h3 class="text-lg font-semibold mb-3">Is Monster Survivors free to play?</h3>
+                    <p class="text-gray-400">Yes! Monster Survivors is completely free to play directly in your browser. No downloads, no subscriptions, just pure survival action.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6">
+                    <h3 class="text-lg font-semibold mb-3">Can I play on mobile devices?</h3>
+                    <p class="text-gray-400">Absolutely! Monster Survivors is fully optimized for both desktop and mobile play. Enjoy the game on any device with a web browser.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6">
+                    <h3 class="text-lg font-semibold mb-3">Do I need to create an account?</h3>
+                    <p class="text-gray-400">No account required! Simply visit MonsterSurvivors.com and start playing instantly. Your progress is saved locally in your browser.</p>
+                </div>
+                <div class="apple-card rounded-2xl p-6">
+                    <h3 class="text-lg font-semibold mb-3">What's the best strategy for beginners?</h3>
+                    <p class="text-gray-400">Start by focusing on movement speed and area-of-effect attacks. These will help you survive longer while you learn enemy patterns and discover powerful combinations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 sm:px-6 lg:px-8 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-3 mb-6 md:mb-0">
+                    <div class="w-8 h-8 rounded-lg apple-gradient flex items-center justify-center">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+                        </svg>
+                    </div>
+                    <span class="text-lg font-semibold text-gradient">Monster Survivors</span>
+                </div>
+                <div class="text-center md:text-right text-gray-500 text-sm">
+                    <p>&copy; 2025 MonsterSurvivors.com. All rights reserved.</p>
+                    <p class="mt-1">Play the best free online survival games.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Monster Survivors",
+        "description": "Survive endless waves of monsters, unlock powerful abilities, and become the ultimate survivor in this thrilling action-packed adventure.",
+        "url": "https://monstersurvivors.com",
+        "genre": ["Action", "Survival", "Roguelike"],
+        "gamePlatform": "Web Browser",
+        "applicationCategory": "Game",
+        "operatingSystem": "Any",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        }
+    }
+    </script>
+</body>
+</html>
